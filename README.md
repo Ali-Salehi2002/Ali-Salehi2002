@@ -44,5 +44,3 @@ I enjoy building maintainable backend systems, RESTful APIs and responsive busin
 ## Contact
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ali-salehi-574257351/)
 - Email: ali.salehi.web@gmail.com
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/علی-صالحی-574257351/)
-- Email: YOUR_PROFESSIONAL_EMAIL
