@@ -1,46 +1,51 @@
 
-# Hi, I'm Ali 👋
+# Hi, I'm Ali Salehi 👋
 
 ### Full-Stack Laravel Developer
 
-I'm a web developer and computer science student based in Shiraz, Iran, specialising in Laravel, PHP and custom web applications.
+I'm a web developer and computer science student based in Shiraz, Iran.
 
-I enjoy building maintainable backend systems, RESTful APIs and responsive business websites.
+I specialize in Laravel and PHP, building business websites, REST APIs and custom web applications.
 
-## What I Do
+### Technical Skills
 
-- Laravel and PHP development
-- REST API design and integration
-- Authentication and role-based access control
-- Business websites and custom web applications
-- Multilingual websites and RTL/LTR layouts
-- Automated testing and database design
+**Backend**
+- PHP 8.2
+- Laravel 11/12
+- REST API Development
+- MySQL / MariaDB
+- Redis
 
-## Tech Stack
+**Frontend**
+- JavaScript
+- Vue.js 3
+- Inertia.js
+- Tailwind CSS
+- Alpine.js
+- Blade
 
-**Backend:** Laravel, PHP, MySQL, MariaDB, Redis
+**Tools & Technologies**
+- Git
+- Composer
+- Vite
+- Laravel Reverb
+- Python
 
-**Frontend:** Blade, Tailwind CSS, DaisyUI, Alpine.js, Vue.js, Inertia.js
+### Featured Projects
 
-**Tools:** Git, Composer, Vite, Python
+- **PRSS:** Corporate multilingual business website.
+- **ApiTest:** Laravel REST API with custom ACL and automated tests (in development).
+- **Abyss:** Real-time multiplayer web application (in development).
+- **Python Utilities:** Image processing and file organization tools.
 
-**Real-time:** Laravel Reverb, WebSockets
+### Education
 
-## Selected Projects
+B.Sc. Computer Science — Software Track  
+Islamic Azad University, Shiraz Branch  
+2021–2027 (Expected)
 
-| Project | Description |
-|---------|-------------|
-| PRSS | Multilingual corporate website |
-| ApiTest | REST API with custom ACL and feature tests |
-| Abyss | Multiplayer real-time web application in development |
-| Python Utilities | Duplicate photo detection and file organisation |
+### Contact
 
-## Currently
-
-- Improving my Vue.js and full-stack development skills
-- Building real-time Laravel applications
-- Preparing for freelance development projects
-
-## Contact
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ali-salehi-574257351/)
 - Email: ali.salehi.web@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ali-salehi-web/
+- GitHub: https://github.com/Ali-Salehi2002
